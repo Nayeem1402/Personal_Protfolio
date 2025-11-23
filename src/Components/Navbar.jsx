@@ -6,7 +6,8 @@ import Image from 'next/image';
 export default function Navbar() {
 
   return (
-    <div className="w-10/12 mx-auto justify-between items-center p-4 bg-gray-800 md:flex sticky top-0 z-50">
+   <div>
+     <div className="w-10/12   mx-auto justify-between items-center p-4 bg-[#212428] md:flex sticky top-0 z-50">
 
 
       <div className="flex justify-center md:justify-start w-full hidden md:block">
@@ -18,7 +19,7 @@ export default function Navbar() {
         />
       </div>
 
-      {/* Navbar Links */}
+     
       <div className="navbar text-white font-black w-full">
         <ul className="flex justify-between w-full">
           <li><a className="hf" href="/">Home</a></li>
@@ -28,5 +29,6 @@ export default function Navbar() {
         </ul>
       </div>
     </div>
+   </div>
   );
 }
